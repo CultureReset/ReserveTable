@@ -1,3 +1,14 @@
+> **CultureReset fork of [jameswonlee/ReserveTable](https://github.com/jameswonlee/ReserveTable).** A full-stack, pixel-perfect clone of OpenTable where users can search restaurants and make reservations - Sole developer.
+>
+> - **Why it is here:** Saved for reference.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** see upstream; this fork does not change it. For updates and issues, use [upstream](https://github.com/jameswonlee/ReserveTable).
+>
+> The upstream README follows unchanged.
+
+---
+
 <!-- ## 🚧🚧 This page is still under construction 🚧🚧 -->
 
 <br>
