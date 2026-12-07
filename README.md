@@ -1,11 +1,19 @@
-> **CultureReset fork of [jameswonlee/ReserveTable](https://github.com/jameswonlee/ReserveTable).** A full-stack, pixel-perfect clone of OpenTable where users can search restaurants and make reservations - Sole developer.
->
-> - **Why it is here:** Saved for reference.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** see upstream; this fork does not change it. For updates and issues, use [upstream](https://github.com/jameswonlee/ReserveTable).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[jameswonlee/ReserveTable](https://github.com/jameswonlee/ReserveTable)** (default branch `main`). Upstream describes itself as: A full-stack, pixel-perfect clone of OpenTable where users can search restaurants and make reservations - Sole developer.
+
+- **Why it is here:** Saved for reference.
+- **Does anything run from it:** No.
+- **Sync state:** This copy branched from upstream commit `4f4a8df` (2024-04-03). Upstream `main` now has 0 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** see upstream; this fork does not change it. For updates and issues, use [upstream](https://github.com/jameswonlee/ReserveTable).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `68620c0` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+The upstream README follows unchanged.
 
 ---
 
